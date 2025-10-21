@@ -1,1 +1,1 @@
-# .github
+LEOViz is a Python tool for measuring and visualizing Starlink. It collects real-time telemetry from the Starlink dish (obstruction maps, dish orientation, signal quality), combines it with GPS position data and TLE orbital information to estimate which satellite is serving the user terminal, and generates visualizations showing handoffs, obstructions, and network performance over time and space.
